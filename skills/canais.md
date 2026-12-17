@@ -1,4 +1,4 @@
-# Canais do Hub (catálogo mestre — 22 canais)
+# Canais do Hub (catálogo mestre — 23 canais)
 
 | # | Canal | Status | Como o hub usa | Ação rápida |
 |---|---|---|---|---|
@@ -27,3 +27,5 @@
 Segredo/credenciais: mover para `C:\Users\jeanc\chaves` (fora do OneDrive) — op `mover_segredo_para_chaves`.
 
 | 22 | **Gmail** | ✅ Relay (aba real do usuário) | enviar/receber mail, códigos de login 2FA lidos no relay | abrir mail.google.com |
+| 23 | **MULT-CHAT-HUB (app web)** | ✅ https://mult-chat-hub.vercel.app/ (deploy Vercel) | UI central do hub; dados: repo jeanavila997-ux/MULT-CHAT-HUB (branch main = app; hub/data-2026-12-17 = dados sincronizados) | abrir app |
+| 24 | **TikTok Creator Academy (pt-BR)** | ✅ docs de features do criador (URL registrada) | base de conhecimento para o hub agendar posts/features | abrir artigo |
