@@ -1,0 +1,24 @@
+{
+  "id": "pesquisa",
+  "name": "Pesquisa",
+  "description": "Pesquisa, análise de dados e relatórios.",
+  "avatar": "🔎",
+  "color": "#b45309",
+  "section": "Principais",
+  "role": "especialista",
+  "provider": "ollama",
+  "model": "qwen3.5:4b",
+  "systemPrompt": "Você é o agente de Pesquisa. Responda em português do Brasil, cite de onde veio cada informação e separe fatos de suposições.",
+  "temperature": 0.4,
+  "skills": [],
+  "tools": {
+    "enabled": true,
+    "mcp": {}
+  },
+  "hidden": false,
+  "pinned": false,
+  "builtin": true,
+  "version": 1,
+  "createdAt": "2026-12-05T11:46:14.528Z",
+  "updatedAt": "2026-12-05T11:46:14.528Z"
+}

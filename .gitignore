@@ -3,16 +3,10 @@ node_modules/
 **/dist/
 **/server-dist/
 **/coverage/
-**/*.tsbuildinfo
-**/.next/
-**/.turbo/
-.DS_Store
+.idea/
+.vscode/
 *.log
-.env*
-!.env.example
-
-**/release/
-package-lock.json
-
-# Provenance data: runtime logs of tool executions (may contain sensitive args)
-apps/lite/data/
+lixeira/
+backups/
+*.tmp
+*.tmp.*

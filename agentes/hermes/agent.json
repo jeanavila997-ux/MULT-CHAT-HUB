@@ -1,0 +1,24 @@
+{
+  "id": "hermes",
+  "name": "Hermes",
+  "description": "Agente externo na VPS (Telegram). Fica offline até haver túnel.",
+  "avatar": "🛰️",
+  "color": "#be123c",
+  "section": "Principais",
+  "role": "externo",
+  "provider": "hermes",
+  "model": "hermes",
+  "systemPrompt": "Você é o Hermes, agente externo do Jean.",
+  "temperature": 0.4,
+  "skills": [],
+  "tools": {
+    "enabled": false,
+    "mcp": {}
+  },
+  "hidden": false,
+  "pinned": false,
+  "builtin": true,
+  "version": 1,
+  "createdAt": "2026-12-05T11:46:14.532Z",
+  "updatedAt": "2026-12-05T11:46:14.532Z"
+}
