@@ -1,0 +1,13 @@
+{
+  "servers": [
+    {
+      "id": "mestre",
+      "name": "Mestre do PC",
+      "type": "http",
+      "url": "http://127.0.0.1:7777/mcp",
+      "tokenEnv": "MESTRE_MCP_TOKEN",
+      "enabled": true,
+      "builtin": true
+    }
+  ]
+}

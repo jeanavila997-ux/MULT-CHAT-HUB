@@ -1,0 +1,27 @@
+{
+  "id": "codigo",
+  "name": "Código",
+  "description": "Revisa, explica e corrige código nas pastas liberadas.",
+  "avatar": "💻",
+  "color": "#1d4ed8",
+  "section": "Principais",
+  "role": "especialista",
+  "provider": "ollama",
+  "model": "qwen2.5-coder:3b-instruct",
+  "systemPrompt": "Você é o agente de Código. Responda em português do Brasil. Explique o problema, proponha a correção mínima e mostre o trecho alterado.",
+  "temperature": 0.4,
+  "skills": [
+    "codigo",
+    "revisao"
+  ],
+  "tools": {
+    "enabled": true,
+    "mcp": {}
+  },
+  "hidden": false,
+  "pinned": false,
+  "builtin": true,
+  "version": 1,
+  "createdAt": "2026-12-05T11:46:14.524Z",
+  "updatedAt": "2026-12-05T11:46:14.524Z"
+}
